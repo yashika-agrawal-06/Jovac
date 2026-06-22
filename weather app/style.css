@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f723d0;
+    padding:40px;
+}
+
+.app-container{
+    max-width:600px;
+    margin:auto;
+    text-align:center;
+}
+
+.search-box{
+    margin-bottom:20px;
+}
+
+input{
+    padding:10px;
+    width:250px;
+}
+
+button{
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+.hidden{
+    display:none;
+}
+
+.weather-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+#errorMessage{
+    color:rgb(9, 0, 0);
+}
